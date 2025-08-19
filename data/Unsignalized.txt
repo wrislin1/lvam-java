@@ -1,0 +1,215 @@
+HCM 2010 TWSC
+5: Ave. "B" & Paseo del Somewhere	8/3/2012
+
+
+
+Intersection          													
+Intersection Delay (sec/veh): 		6.3											
+                      													
+
+Movement              		EBL	EBT	EBR	WBL	WBT	WBR	NBL	NBT	NBR	SBL	SBT	SBR
+Volume (vph)          		11	222	33	44	444	66	11	16	10	2	112	66
+Conflicting Peds.(#/hr)		0	0	0	0	0	0	0	0	0	0	0	0
+Sign Control          		Free	Free	Free	Free	Free	Free	Stop	Stop	Stop	Stop	Stop	Stop
+Right Turn Channelized		None	None	None	None	None	None	None	None	None	None	None	None
+Storage Length        		0		0	200		0	0		0	200		0
+Median Width          			12			12			12			12	
+Grade (%)             			0%			0%			0%			0%	
+Peak Hour Factor      		0.92	0.92	0.92	0.92	0.92	0.92	0.92	0.92	0.92	0.92	0.92	0.92
+Heavy Vehicles(%)     		2	2	2	2	2	2	2	2	2	2	2	2
+Movement Flow Rate    		12	241	36	48	483	72	12	17	11	2	122	72
+Number of Lanes       		0	1	0	1	1	0	0	1	0	1	1	0
+                      													
+
+Major/Minor           			Major 1			Major 2			Minor 1			Minor 2	
+Conflicting Flow Rate - All		555	0	0	277	0	0	995	934	259	912	916	278
+             Stage 1  		-	-	-	-	-	-	283	283	-	615	615	-
+             Stage 2  		-	-	-	-	-	-	712	651	-	297	301	-
+Follow-up Headway     		2.218	-	-	2.218	-	-	3.518	4.018	3.318	3.518	4.018	3.318
+Pot Capacity-1 Maneuver		1015	-	-	1286	-	-	224	266	780	255	272	761
+             Stage 1  		-	-	-	-	-	-	724	677	-	479	482	-
+             Stage 2  		-	-	-	-	-	-	423	465	-	712	665	-
+Time blocked-Platoon(%)		0	-	-	0	-	-	0	0	0	0	0	0
+Mov Capacity-1 Maneuver		1015	-	-	1286	-	-	123	252	780	229	258	761
+Mov Capacity-2 Maneuver		-	-	-	-	-	-	123	252	-	229	258	-
+             Stage 1  		-	-	-	-	-	-	714	668	-	472	464	-
+             Stage 2  		-	-	-	-	-	-	272	448	-	674	656	-
+                      													
+
+Approach              		EB			WB			NB			SB		
+HCM Control Delay (s) 		0.4			0.6			24.7			28.5		
+HCM LOS               		A			A			C			D		
+                      													
+
+Lane                  			NBLn1	EBL	EBT	EBR	WBL	WBT	WBR	SBLn1	SBLn2
+Capacity (vph)        			223							229	341
+HCM Control Delay (s) 			24.7	8.589	0	-	7.907	0	-	20.8	28.6
+HCM Lane VC Ratio     			0.18	0.012	-	-	0.037	-	-	0.006	0.57
+HCM Lane LOS          			C	A	A	-	A	A	-	C	D
+HCM 95th Percentile Queue (veh)			0.642	0.036	-	-	0.116	-	-	0.019	3.355
+
+
+Test Problem  11/25/2011 Base Case	Synchro 8 Report
+	Page 0
+
+HCM 2010 TWSC
+6: Ave. "B" & Paseo "A"	8/3/2012
+
+
+
+Intersection          										
+Intersection Delay (sec/veh): 		$ 662.9								
+                      										
+
+Movement              		WBL		WBR		NBT	NBR	SBL	SBT	
+Volume (vph)          		122		99		444	12	680	344	
+Conflicting Peds.(#/hr)		0		0		0	0	0	0	
+Sign Control          		Stop		Stop		Free	Free	Free	Free	
+Right Turn Channelized		None		None		None	None	None	None	
+Storage Length        		0		0			0	0		
+Median Width          		12				24			24	
+Grade (%)             		0%				0%			0%	
+Peak Hour Factor      		0.92		0.92		0.92	0.92	0.92	0.92	
+Heavy Vehicles(%)     		2		2		2	2	2	2	
+Movement Flow Rate    		133		108		483	13	739	374	
+Number of Lanes       		1		0		1	0	1	1	
+                      										
+
+Major/Minor           						Major 1			Major 2	
+Conflicting Flow Rate - All		2342		490		0	0	496	0	
+             Stage 1  		490		-		-	-	-	-	
+             Stage 2  		1852		-		-	-	-	-	
+Follow-up Headway     		3.518		3.318		-	-	2.218	-	
+Pot Capacity-1 Maneuver		# 40		578		-	-	1068	-	
+             Stage 1  		616		-		-	-	-	-	
+             Stage 2  		136		-		-	-	-	-	
+Time blocked-Platoon(%)		0		0		-	-	0	-	
+Mov Capacity-1 Maneuver		# 12		578		-	-	1068	-	
+Mov Capacity-2 Maneuver		# 12		-		-	-	-	-	
+             Stage 1  		616		-		-	-	-	-	
+             Stage 2  		# 42		-		-	-	-	-	
+                      										
+
+Approach              		WB				NB		SB		
+HCM Control Delay (s) 		$ 5054.8				0		10.3		
+HCM LOS               		F				A		B		
+                      										
+
+Lane                  			NBT	NBR	WBLn1	SBL	SBT
+Capacity (vph)        					21		
+HCM Control Delay (s) 			-	-	$ 5054.8	15.572	-
+HCM Lane VC Ratio     			-	-	11.439	0.692	-
+HCM Lane LOS          			-	-	F	C	-
+HCM 95th Percentile Queue (veh)			-	-	30.368	5.897	-
+
+
+Test Problem  11/25/2011 Base Case	Synchro 8 Report
+	Page 0
+
+HCM 2010 TWSC
+7: Ave. "B" & Paseo "B" 	8/3/2012
+
+
+
+Intersection          										
+Intersection Delay (sec/veh): 		12.2								
+                      										
+
+Movement              		EBL		EBR	NBL	NBT			SBT	SBR
+Volume (vph)          		12		88	444	400			900	66
+Conflicting Peds.(#/hr)		0		0	0	0			0	0
+Sign Control          		Stop		Stop	Free	Free			Free	Free
+Right Turn Channelized		None		None	None	None			None	None
+Storage Length        		100		0	100					0
+Median Width          		12				12			12	
+Grade (%)             		0%				0%			0%	
+Peak Hour Factor      		0.92		0.92	0.92	0.92			0.92	0.92
+Heavy Vehicles(%)     		2		2	2	2			2	2
+Movement Flow Rate    		13		96	483	435			978	72
+Number of Lanes       		1		1	1	1			1	0
+                      										
+
+Major/Minor           						Major 1			Major 2	
+Conflicting Flow Rate - All		2415		1014	1050	0			0	0
+             Stage 1  		1014		-	-	-			-	-
+             Stage 2  		1401		-	-	-			-	-
+Follow-up Headway     		3.518		3.318	2.218	-			-	-
+Pot Capacity-1 Maneuver		36		290	663	-			-	-
+             Stage 1  		350		-	-	-			-	-
+             Stage 2  		228		-	-	-			-	-
+Time blocked-Platoon(%)		0		0	0	-			-	-
+Mov Capacity-1 Maneuver		# 10		290	663	-			-	-
+Mov Capacity-2 Maneuver		# 10		-	-	-			-	-
+             Stage 1  		350		-	-	-			-	-
+             Stage 2  		62		-	-	-			-	-
+                      										
+
+Approach              		EB			NB				SB	
+HCM Control Delay (s) 		128.4			12.4				0	
+HCM LOS               		F			B				A	
+                      										
+
+Lane                  			NBL	NBT	EBLn1	EBLn2	SBT	SBR
+Capacity (vph)        					10	290		
+HCM Control Delay (s) 			23.551	-	$ -1	23.4	-	-
+HCM Lane VC Ratio     			0.728	-	1.304	0.33	-	-
+HCM Lane LOS          			C	-	F	C	-	-
+HCM 95th Percentile Queue (veh)			6.278	-	2.41	1.396	-	-
+
+
+Test Problem  11/25/2011 Base Case	Synchro 8 Report
+	Page 0
+
+HCM 2010 TWSC
+9: Ave. "C" & Paseo del Somewhere	8/3/2012
+
+
+
+Intersection          										
+Intersection Delay (sec/veh): 		5.3								
+                      										
+
+Movement              			EBT	EBR	WBL	WBT		NBL		NBR
+Volume (vph)          			77	88	555	678		12		67
+Conflicting Peds.(#/hr)			0	0	0	0		0		0
+Sign Control          			Free	Free	Free	Free		Stop		Stop
+Right Turn Channelized			None	None	None	None		None		None
+Storage Length        				200	200			200		0
+Median Width          			12			12		12		
+Grade (%)             			0%			0%		0%		
+Peak Hour Factor      			0.92	0.92	0.92	0.92		0.92		0.92
+Heavy Vehicles(%)     			2	2	2	2		2		2
+Movement Flow Rate    			84	96	603	737		13		73
+Number of Lanes       			1	1	1	1		1		1
+                      										
+
+Major/Minor           			Major 1			Major 2				
+Conflicting Flow Rate - All			0	0	180	0		2075		90
+             Stage 1  			-	-	-	-		132		-
+             Stage 2  			-	-	-	-		1943		-
+Follow-up Headway     			-	-	2.218	-		3.518		3.318
+Pot Capacity-1 Maneuver			-	-	1396	-		59		968
+             Stage 1  			-	-	-	-		894		-
+             Stage 2  			-	-	-	-		123		-
+Time blocked-Platoon(%)			-	-	0	-		0		0
+Mov Capacity-1 Maneuver			-	-	1396	-		34		968
+Mov Capacity-2 Maneuver			-	-	-	-		34		-
+             Stage 1  			-	-	-	-		894		-
+             Stage 2  			-	-	-	-		70		-
+                      										
+
+Approach              			EB		WB			NB		
+HCM Control Delay (s) 			0		4.3			32.8		
+HCM LOS               			A		A			D		
+                      										
+
+Lane                  			NBLn1	NBLn2	EBT	EBR	WBL	WBT
+Capacity (vph)        			34	968				
+HCM Control Delay (s) 			165.9	9	-	-	9.526	-
+HCM Lane VC Ratio     			0.384	0.075	-	-	0.432	-
+HCM Lane LOS          			F	A	-	-	A	-
+HCM 95th Percentile Queue (veh)			1.261	0.244	-	-	2.233	-
+
+
+Test Problem  11/25/2011 Base Case	Synchro 8 Report
+	Page 0

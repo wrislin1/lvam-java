@@ -1,0 +1,833 @@
+HCM 2010 Signalized Intersection Summary	Terry O. Brown, P.E.
+1: 1st St. & North St.	1/26/2013
+
+
+
+Movement              		EBL	EBT	EBR	WBL	WBT	WBR	NBL	NBT	NBR	SBL	SBT	SBR
+Lane Configurations   		1	2>	0	1	2	1	2	2	1	1	2>	0
+Volume (veh/h)        		100	101	102	103	104	105	106	107	108	109	110	111
+Number                		7	4	14	3	8	18	5	2	12	1	6	16
+Initial Q (Qb), veh   		0	0	0	0	0	0	0	0	0	0	0	0
+Ped-Bike Adj(A_pbT)   		1.00		1.00	1.00		1.00	1.00		1.00	1.00		1.00
+Parking Bus Adj       		1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00
+Adj Sat Flow veh/h/ln 		184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5
+Lanes                 		1	2	0	1	2	1	2	2	1	1	2	0
+Cap, veh/h            		524	350	314	498	771	674	443	841	612	369	561	502
+Arrive On Green       		0.13	0.20	0.20	0.15	0.22	0.22	0.04	0.08	0.08	0.21	0.32	0.32
+Sat Flow, veh/h       		1757	1752	1568	1757	3505	1568	3408	3505	1568	1757	1752	1568
+Grp Volume(v), veh/h  		105	106	107	108	109	111	112	113	114	115	116	117
+Grp Sat Flow(s),veh/h/ln		1757	1752	1568	1757	1752	1568	1704	1752	1568	1757	1752	1568
+Q Serve(g_s), s       		4.3	5.2	5.9	4.1	2.5	4.3	3.2	3.0	5.5	5.5	4.8	5.5
+Cycle Q Clear(g_c), s 		4.3	5.2	5.9	4.1	2.5	4.3	3.2	3.0	5.5	5.5	4.8	5.5
+Prop In Lane          		1.00		1.00	1.00		1.00	1.00		1.00	1.00		1.00
+Lane Grp Cap(c), veh/h		524	350	314	498	771	674	443	841	612	369	561	502
+V/C Ratio(X)          		0.20	0.30	0.34	0.22	0.14	0.16	0.25	0.13	0.19	0.31	0.21	0.23
+Avail Cap(c_a), veh/h 		524	350	314	498	771	674	443	841	612	369	561	502
+HCM Platoon Ratio     		0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00
+Upstream Filter(I)    		1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00
+Uniform Delay (d), s/veh		23.9	34.1	34.3	21.5	31.4	17.5	43.2	36.4	24.6	33.4	24.8	25.0
+Incr Delay (d2), s/veh		0.9	2.2	2.9	1.0	0.4	0.5	1.4	0.3	0.7	2.2	0.8	1.1
+Initial Q Delay(d3),s/veh		0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+%ile Back of Q (50%), veh/ln		1.9	2.5	2.6	1.9	1.1	1.7	1.5	1.4	2.4	2.7	2.2	2.3
+Lane Grp Delay (d), s/veh		24.7	36.3	37.3	22.5	31.8	18.0	44.5	36.7	25.2	35.6	25.6	26.1
+Lane Grp LOS          		C	D	D	C	C	B	D	D	C	D	C	C
+Approach Vol, veh/h   			318			328			339			348	
+Approach Delay, s/veh 			32.8			24.1			35.4			29.1	
+Approach LOS          			C			C			D			C	
+
+Timer                 													
+Assigned Phs          		7	4		3	8		5	2		1	6	
+Phs Duration (G+Y+Rc), s		18.0	25.0		20.0	27.0		18.0	29.0		26.0	37.0	
+Change Period (Y+Rc), s		5.0	5.0		5.0	5.0		5.0	5.0		5.0	5.0	
+Max Green Setting (Gmax), s		13.0	20.0		15.0	22.0		13.0	24.0		21.0	32.0	
+Max Q Clear Time (g_c+I1), s		6.3	7.9		6.1	6.3		5.2	7.5		7.5	7.5	
+Green Ext Time (p_c), s		0.1	1.8		0.1	2.1		0.2	2.3		0.2	2.5	
+
+Intersection Summary
+HCM 2010 Ctrl Delay   				30.3
+HCM 2010 LOS          				C
+
+Notes
+
+
+Sample File for Dan Baseline	Synchro 8 Report
+	Sample.syn
+
+HCM 2010 TWSC	Terry O. Brown, P.E.
+2: 2nd St. & North St.	1/26/2013
+
+
+
+Intersection          										
+Intersection Delay, s/veh		8.1								
+                      										
+
+Movement              			EBT	EBR	WBL	WBT		NBL		NBR
+Vol, veh/h            			200	9	9	203		204		205
+Conflicting Peds, #/hr			0	0	0	0		0		0
+Sign Control          			Free	Free	Free	Free		Stop		Stop
+RT Channelized        			None	None	None	None		None		None
+Storage Length        				0	0			0		0
+Median Width          			12			12		12		
+Grade, %              			0%			0%		0%		
+Peak Hour Factor      			0.95	0.95	0.95	0.95		0.95		0.95
+Heavy Vehicles, %     			3	3	3	3		3		3
+Mvmt Flow             			211	9	9	214		215		216
+Number of Lanes       			2	0	0	2		1		0
+                      										
+
+Major/Minor           			Major 1			Major 2				
+Conflicting Flow All  			0	0	220	0		341		110
+             Stage 1  			-	-	-	-		215		-
+             Stage 2  			-	-	-	-		126		-
+Follow-up Headway     			-	-	2.23	-		3.53		3.33
+Pot Capacity-1 Maneuver			-	-	1339	-		626		919
+             Stage 1  			-	-	-	-		797		-
+             Stage 2  			-	-	-	-		883		-
+Time blocked-Platoon, %			-	-	0	-		0		0
+Mov Capacity-1 Maneuver			-	-	1339	-		621		919
+Mov Capacity-2 Maneuver			-	-	-	-		621		-
+             Stage 1  			-	-	-	-		797		-
+             Stage 2  			-	-	-	-		876		-
+                      										
+
+Approach              			EB		WB			NB		
+HCM Control Delay, s  			0		0.3			16.3		
+HCM LOS               			-		-			C		
+                      										
+
+Minor Lane / Major Mvmt			NBLn1	EBT	EBR	WBL	WBT
+Cap, veh/h            			742	-	-	1339	-
+HCM Control Delay, s  			16.3	-	-	7.708	0
+HCM Lane V/C Ratio    			0.58	-	-	0.01	-
+HCM Lane LOS          			C	-	-	A	A
+HCM 95th-tile Q, veh  			3.8	-	-	0.0	-
+
+Notes
+~ : Volume Exceeds Capacity; $ : Delay Exceeds 300 Seconds; Error : Computation Not Defined
+
+
+Sample File for Dan Baseline	Synchro 8 Report
+	Sample.syn
+
+HCM 2010 Signalized Intersection Summary	Terry O. Brown, P.E.
+3: 3rd St. & North St.	1/26/2013
+
+
+
+Movement              		EBL	EBT	EBR	WBL	WBT	WBR	NBL	NBT	NBR	SBL	SBT	SBR
+Lane Configurations   		1	2>	0	1	2>	0	0	<1>	0	0	<1>	0
+Volume (veh/h)        		300	301	302	303	304	305	306	307	308	309	310	311
+Number                		7	4	14	3	8	18	5	2	12	1	6	16
+Initial Q (Qb), veh   		0	0	0	0	0	0	0	0	0	0	0	0
+Ped-Bike Adj(A_pbT)   		1.00		1.00	1.00		1.00	1.00		1.00	1.00		1.00
+Parking Bus Adj       		1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00
+Adj Sat Flow veh/h/ln 		184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5
+Lanes                 		1	2	0	1	2	0	0	1	0	0	1	0
+Cap, veh/h            		228	263	235	228	263	235	276	229	229	276	229	229
+Arrive On Green       		0.03	0.05	0.05	0.03	0.05	0.05	1.00	1.00	1.00	0.62	0.62	0.62
+Sat Flow, veh/h       		1757	1752	1568	1757	1752	1568	367	369	370	368	369	370
+Grp Volume(v), veh/h  		316	317	318	319	320	321	969	0	0	978	0	0
+Grp Sat Flow(s),veh/h/ln		1757	1752	1568	1757	1752	1568	1107	0	0	1106	0	0
+Q Serve(g_s), s       		8.0	15.0	15.0	8.0	15.0	15.0	0.0	0.0	0.0	0.0	0.0	0.0
+Cycle Q Clear(g_c), s 		8.0	15.0	15.0	8.0	15.0	15.0	62.0	0.0	0.0	62.0	0.0	0.0
+Prop In Lane          		1.00		1.00	1.00		1.00	0.33		0.33	0.33		0.33
+Lane Grp Cap(c), veh/h		228	263	235	228	263	235	734	0	0	734	0	0
+V/C Ratio(X)          		1.39	1.21	1.35	1.40	1.22	1.36	1.32	0.00	0.00	1.33	0.00	0.00
+Avail Cap(c_a), veh/h 		228	263	235	228	263	235	734	0	0	734	0	0
+HCM Platoon Ratio     		0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00
+Upstream Filter(I)    		1.00	1.00	1.00	1.00	1.00	1.00	1.00	0.00	0.00	1.00	0.00	0.00
+Uniform Delay (d), s/veh		40.0	47.5	47.5	40.0	47.5	47.5	2.0	0.0	0.0	21.0	0.0	0.0
+Incr Delay (d2), s/veh		198.2	122.9	183.8	203.5	127.3	189.0	153.5	0.0	0.0	159.0	0.0	0.0
+Initial Q Delay(d3),s/veh		0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+%ile Back of Q (50%), veh/ln		14.5	16.1	18.4	14.9	16.4	18.7	31.3	0.0	0.0	50.8	0.0	0.0
+Lane Grp Delay (d), s/veh		238.3	170.4	231.3	243.5	174.8	236.6	155.6	0.0	0.0	180.1	0.0	0.0
+Lane Grp LOS          		F	F	F	F	F	F	F			F		
+Approach Vol, veh/h   			951			960			969			978	
+Approach Delay, s/veh 			213.3			218.3			155.6			180.1	
+Approach LOS          			F			F			F			F	
+
+Timer                 													
+Assigned Phs          		7	4		3	8			2			6	
+Phs Duration (G+Y+Rc), s		13.0	20.0		13.0	20.0			67.0			67.0	
+Change Period (Y+Rc), s		5.0	5.0		5.0	5.0			5.0			5.0	
+Max Green Setting (Gmax), s		8.0	15.0		8.0	15.0			62.0			62.0	
+Max Q Clear Time (g_c+I1), s		10.0	17.0		10.0	17.0			64.0			64.0	
+Green Ext Time (p_c), s		0.0	0.0		0.0	0.0			0.0			0.0	
+
+Intersection Summary
+HCM 2010 Ctrl Delay   				191.6
+HCM 2010 LOS          				F
+
+Notes
+
+
+Sample File for Dan Baseline	Synchro 8 Report
+	Sample.syn
+
+HCM 2010 Signalized Intersection Summary	Terry O. Brown, P.E.
+4: 4th St. & North St.	1/26/2013
+
+
+
+Movement              			EBT	EBR	WBL	WBT		NBL		NBR			
+Lane Configurations   			2	1	1	2		1		1			
+Volume (veh/h)        			400	401	402	403		404		405			
+Number                			4	14	3	8		5		12			
+Initial Q (Qb), veh   			0	0	0	0		0		0			
+Ped-Bike Adj(A_pbT)   				1.00	1.00			1.00		1.00			
+Parking Bus Adj       			1.00	1.00	1.00	1.00		1.00		1.00			
+Adj Sat Flow veh/h/ln 			184.5	184.5	184.5	184.5		184.5		184.5			
+Lanes                 			2	1	1	2		1		1			
+Cap, veh/h            			631	862	647	1858		650		580			
+Arrive On Green       			0.30	0.30	0.30	0.53		0.37		0.37			
+Sat Flow, veh/h       			3597	1568	1757	3597		1757		1568			
+Grp Volume(v), veh/h  			421	422	423	424		425		426			
+Grp Sat Flow(s),veh/h/ln			1752	1568	1757	1752		1757		1568			
+Q Serve(g_s), s       			10.5	18.0	15.9	6.5		20.1		23.5			
+Cycle Q Clear(g_c), s 			10.5	18.0	15.9	6.5		20.1		23.5			
+Prop In Lane          				1.00	1.00			1.00		1.00			
+Lane Grp Cap(c), veh/h			631	862	647	1858		650		580			
+V/C Ratio(X)          			0.67	0.49	0.65	0.23		0.65		0.73			
+Avail Cap(c_a), veh/h 			631	862	647	1858		650		580			
+HCM Platoon Ratio     			0.00	0.00	0.00	0.00		0.00		0.00			
+Upstream Filter(I)    			1.00	1.00	1.00	1.00		1.00		1.00			
+Uniform Delay (d), s/veh			32.4	12.1	18.0	12.6		26.2		27.2			
+Incr Delay (d2), s/veh			5.5	2.0	5.1	0.3		5.1		8.0			
+Initial Q Delay(d3),s/veh			0.0	0.0	0.0	0.0		0.0		0.0			
+%ile Back of Q (50%), veh/ln			4.7	10.6	7.4	2.7		9.5		10.3			
+Lane Grp Delay (d), s/veh			37.9	14.1	23.1	12.9		31.2		35.3			
+Lane Grp LOS          			D	B	C	B		C		D			
+Approach Vol, veh/h   			843			847		851					
+Approach Delay, s/veh 			26.0			18.0		33.3					
+Approach LOS          			C			B		C					
+
+Timer                 													
+Assigned Phs          			4		3	8							
+Phs Duration (G+Y+Rc), s			23.0		35.0	58.0							
+Change Period (Y+Rc), s			5.0		5.0	5.0							
+Max Green Setting (Gmax), s			18.0		30.0	53.0							
+Max Q Clear Time (g_c+I1), s			20.0		17.9	8.5							
+Green Ext Time (p_c), s			0.0		1.1	9.2							
+
+Intersection Summary
+HCM 2010 Ctrl Delay   				25.7
+HCM 2010 LOS          				C
+
+Notes
+
+
+Sample File for Dan Baseline	Synchro 8 Report
+	Sample.syn
+
+HCM 2010 Signalized Intersection Summary	Terry O. Brown, P.E.
+5: 5th St. & North St.	1/26/2013
+
+
+
+Movement              		EBL	EBT	EBR	WBL	WBT	WBR	NBL	NBT	NBR	SBL	SBT	SBR
+Lane Configurations   		1	2	1	1	2>	0	2	2	1	2	3>	0
+Volume (veh/h)        		500	501	502	503	504	505	506	507	508	509	510	511
+Number                		7	4	14	3	8	18	5	2	12	1	6	16
+Initial Q (Qb), veh   		0	0	0	0	0	0	0	0	0	0	0	0
+Ped-Bike Adj(A_pbT)   		1.00		1.00	1.00		1.00	1.00		1.00	1.00		1.00
+Parking Bus Adj       		1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00
+Adj Sat Flow veh/h/ln 		184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5
+Lanes                 		1	2	1	1	2	0	2	2	1	2	3	0
+Cap, veh/h            		469	631	517	563	403	361	511	666	721	545	671	314
+Arrive On Green       		0.07	0.06	0.06	0.27	0.23	0.23	0.05	0.06	0.06	0.16	0.20	0.20
+Sat Flow, veh/h       		1757	3505	1568	1757	1752	1568	3408	3505	1568	3408	3357	1568
+Grp Volume(v), veh/h  		526	527	528	529	531	532	533	534	535	536	537	538
+Grp Sat Flow(s),veh/h/ln		1757	1752	1568	1757	1752	1568	1704	1752	1568	1704	1679	1568
+Q Serve(g_s), s       		22.0	14.9	18.0	24.2	23.0	23.0	15.0	15.0	19.0	15.7	15.2	20.0
+Cycle Q Clear(g_c), s 		22.0	14.9	18.0	24.2	23.0	23.0	15.0	15.0	19.0	15.7	15.2	20.0
+Prop In Lane          		1.00		1.00	1.00		1.00	1.00		1.00	1.00		1.00
+Lane Grp Cap(c), veh/h		469	631	517	563	403	361	511	666	721	545	671	314
+V/C Ratio(X)          		1.12	0.84	1.02	0.94	1.32	1.48	1.04	0.80	0.74	0.98	0.80	1.72
+Avail Cap(c_a), veh/h 		469	631	517	563	403	361	511	666	721	545	671	314
+HCM Platoon Ratio     		0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00
+Upstream Filter(I)    		1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00
+Uniform Delay (d), s/veh		33.9	45.6	37.3	25.4	38.5	38.5	47.5	45.0	24.5	41.9	38.1	40.0
+Incr Delay (d2), s/veh		79.2	12.4	44.8	25.7	159.4	228.3	51.3	9.9	6.8	34.6	9.7	335.2
+Initial Q Delay(d3),s/veh		0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+%ile Back of Q (50%), veh/ln		20.0	8.1	18.8	12.4	27.9	31.9	10.6	8.0	11.4	9.4	7.3	37.1
+Lane Grp Delay (d), s/veh		113.0	58.0	82.2	51.1	197.9	266.8	98.9	54.9	31.3	76.4	47.8	375.2
+Lane Grp LOS          		F	E	F	D	F	F	F	D	C	E	D	F
+Approach Vol, veh/h   			1581			1592			1602			1611	
+Approach Delay, s/veh 			84.4			172.2			61.6			166.7	
+Approach LOS          			F			F			E			F	
+
+Timer                 													
+Assigned Phs          		7	4		3	8		5	2		1	6	
+Phs Duration (G+Y+Rc), s		27.0	23.0		32.0	28.0		20.0	24.0		21.0	25.0	
+Change Period (Y+Rc), s		5.0	5.0		5.0	5.0		5.0	5.0		5.0	5.0	
+Max Green Setting (Gmax), s		22.0	18.0		27.0	23.0		15.0	19.0		16.0	20.0	
+Max Q Clear Time (g_c+I1), s		24.0	20.0		26.2	25.0		17.0	21.0		17.7	22.0	
+Green Ext Time (p_c), s		0.0	0.0		0.2	0.0		0.0	0.0		0.0	0.0	
+
+Intersection Summary
+HCM 2010 Ctrl Delay   				121.3
+HCM 2010 LOS          				F
+
+Notes
+
+
+Sample File for Dan Baseline	Synchro 8 Report
+	Sample.syn
+
+HCM 2010 TWSC	Terry O. Brown, P.E.
+6: 1st St. & Mid St.	1/26/2013
+
+
+
+Intersection          										
+Intersection Delay, s/veh		5.9								
+                      										
+
+Movement              		WBL		WBR		NBT	NBR	SBL	SBT	
+Vol, veh/h            		120		121		122	123	124	125	
+Conflicting Peds, #/hr		0		0		0	0	0	0	
+Sign Control          		Stop		Stop		Free	Free	Free	Free	
+RT Channelized        		None		None		None	None	None	None	
+Storage Length        		0		0			100	150		
+Median Width          		24				24			24	
+Grade, %              		0%				0%			0%	
+Peak Hour Factor      		0.95		0.95		0.95	0.95	0.95	0.95	
+Heavy Vehicles, %     		3		3		3	3	3	3	
+Mvmt Flow             		126		127		128	129	131	132	
+Number of Lanes       		1		0		2	1	1	2	
+                      										
+
+Major/Minor           						Major 1			Major 2	
+Conflicting Flow All  		455		64		0	0	128	0	
+             Stage 1  		128		-		-	-	-	-	
+             Stage 2  		327		-		-	-	-	-	
+Follow-up Headway     		3.53		3.33		-	-	2.23	-	
+Pot Capacity-1 Maneuver		531		984		-	-	1448	-	
+             Stage 1  		881		-		-	-	-	-	
+             Stage 2  		700		-		-	-	-	-	
+Time blocked-Platoon, %		0		0		-	-	0	-	
+Mov Capacity-1 Maneuver		483		984		-	-	1448	-	
+Mov Capacity-2 Maneuver		483		-		-	-	-	-	
+             Stage 1  		881		-		-	-	-	-	
+             Stage 2  		637		-		-	-	-	-	
+                      										
+
+Approach              		WB				NB		SB		
+HCM Control Delay, s  		14.1				0		3.9		
+HCM LOS               		B				-		-		
+                      										
+
+Minor Lane / Major Mvmt			NBT	NBR	WBLn1	SBL	SBT
+Cap, veh/h            			-	-	649	1448	-
+HCM Control Delay, s  			-	-	14.1	7.732	-
+HCM Lane V/C Ratio    			-	-	0.39	0.09	-
+HCM Lane LOS          			-	-	B	A	-
+HCM 95th-tile Q, veh  			-	-	1.9	0.3	-
+
+Notes
+~ : Volume Exceeds Capacity; $ : Delay Exceeds 300 Seconds; Error : Computation Not Defined
+
+
+Sample File for Dan Baseline	Synchro 8 Report
+	Sample.syn
+
+HCM 2010 TWSC	Terry O. Brown, P.E.
+7: 2nd St. & Mid St.	1/26/2013
+
+
+
+Intersection          													
+Intersection Delay, s/veh		1.5											
+                      													
+
+Movement              		EBL	EBT	EBR	WBL	WBT	WBR	NBL	NBT	NBR	SBL	SBT	SBR
+Vol, veh/h            		220	221	222	223	224	225	226	227	228	229	230	231
+Conflicting Peds, #/hr		0	0	0	0	0	0	0	0	0	0	0	0
+Sign Control          		Free	Free	Free	Free	Free	Free	Stop	Stop	Stop	Stop	Stop	Stop
+RT Channelized        		None	None	None	None	None	None	None	None	None	None	None	None
+Storage Length        		150		0	0		0	0		0	0		0
+Median Width          			12			12			12			12	
+Grade, %              			0%			0%			0%			0%	
+Peak Hour Factor      		0.95	0.95	0.95	0.95	0.95	0.95	0.95	0.95	0.95	0.95	0.95	0.95
+Heavy Vehicles, %     		3	3	3	3	3	3	3	3	3	3	3	3
+Mvmt Flow             		232	233	234	235	236	237	238	239	240	241	242	243
+Number of Lanes       		1	1	0	0	1	0	0	1	0	0	1	0
+                      													
+
+Major/Minor           			Major 1			Major 2			Minor 1			Minor 2	
+Conflicting Flow All  		473	0	0	466	0	0	1879	1755	349	1876	1753	354
+             Stage 1  		-	-	-	-	-	-	813	813	-	824	824	-
+             Stage 2  		-	-	-	-	-	-	1066	942	-	1052	929	-
+Follow-up Headway     		2.227	-	-	2.227	-	-	3.527	4.027	3.327	3.527	4.027	3.327
+Pot Capacity-1 Maneuver		1084	-	-	1090	-	-	# 54	# 85	692	# 54	# 85	688
+             Stage 1  		-	-	-	-	-	-	371	390	-	366	386	-
+             Stage 2  		-	-	-	-	-	-	268	340	-	273	345	-
+Time blocked-Platoon, %		0	-	-	0	-	-	0	0	0	0	0	0
+Mov Capacity-1 Maneuver		1084	-	-	1090	-	-	-	# 47	692	-	# 47	688
+Mov Capacity-2 Maneuver		-	-	-	-	-	-	-	# 47	-	-	# 47	-
+             Stage 1  		-	-	-	-	-	-	292	307	-	288	269	-
+             Stage 2  		-	-	-	-	-	-	# 12	# 237	-	# 31	271	-
+                      													
+
+Approach              		EB			WB			NB			SB		
+HCM Control Delay, s  		3.1			3.1			-			-		
+HCM LOS               		-			-			-			-		
+                      													
+
+Minor Lane / Major Mvmt			NBLn1	EBL	EBT	EBR	WBL	WBT	WBR	SBLn1
+Cap, veh/h            			-	1084	-	-	1090	-	-	-
+HCM Control Delay, s  			-	9.221	-	-	9.207	0	-	-
+HCM Lane V/C Ratio    			-	0.21	-	-	0.21	-	-	-
+HCM Lane LOS          			-	A	-	-	A	A	-	-
+HCM 95th-tile Q, veh  			-	0.8	-	-	0.8	-	-	-
+
+Notes
+~ : Volume Exceeds Capacity; $ : Delay Exceeds 300 Seconds; Error : Computation Not Defined
+
+
+Sample File for Dan Baseline	Synchro 8 Report
+	Sample.syn
+
+HCM 2010 Signalized Intersection Summary	Terry O. Brown, P.E.
+8: 3rd St. & Mid St.	1/26/2013
+
+
+
+Movement              		EBL	EBT	EBR	WBL	WBT	WBR	NBL	NBT	NBR	SBL	SBT	SBR
+Lane Configurations   		0	<1	1	1	1	1	0	<1>	0	0	<1>	0
+Volume (veh/h)        		320	321	322	323	324	325	99	327	99	99	330	99
+Number                		7	4	14	3	8	18	5	2	12	1	6	16
+Initial Q (Qb), veh   		0	0	0	0	0	0	0	0	0	0	0	0
+Ped-Bike Adj(A_pbT)   		1.00		1.00	1.00		1.00	1.00		1.00	1.00		1.00
+Parking Bus Adj       		1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00
+Adj Sat Flow veh/h/ln 		184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5
+Lanes                 		0	1	1	1	1	1	0	1	0	0	1	0
+Cap, veh/h            		261	207	643	230	1015	862	102	263	75	102	265	75
+Arrive On Green       		0.41	0.41	0.41	0.03	0.18	0.18	0.47	0.47	0.47	0.35	0.35	0.35
+Sat Flow, veh/h       		504	506	1568	1757	1845	1568	170	752	214	170	757	214
+Grp Volume(v), veh/h  		675	0	339	340	341	342	552	0	0	555	0	0
+Grp Sat Flow(s),veh/h/ln		1010	0	1568	1757	1845	1568	1137	0	0	1141	0	0
+Q Serve(g_s), s       		38.9	0.0	16.3	9.0	16.1	19.2	0.0	0.0	0.0	0.0	0.0	0.0
+Cycle Q Clear(g_c), s 		41.0	0.0	16.3	9.0	16.1	19.2	35.0	0.0	0.0	35.0	0.0	0.0
+Prop In Lane          		0.50		1.00	1.00		1.00	0.19		0.19	0.19		0.19
+Lane Grp Cap(c), veh/h		468	0	643	230	1015	862	441	0	0	442	0	0
+V/C Ratio(X)          		1.44	0.00	0.53	1.48	0.34	0.40	1.25	0.00	0.00	1.26	0.00	0.00
+Avail Cap(c_a), veh/h 		468	0	643	230	1015	862	441	0	0	442	0	0
+HCM Platoon Ratio     		0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00
+Upstream Filter(I)    		1.00	0.00	1.00	1.00	1.00	1.00	1.00	0.00	0.00	1.00	0.00	0.00
+Uniform Delay (d), s/veh		130.2	0.0	22.2	32.1	25.0	26.3	27.3	0.0	0.0	33.0	0.0	0.0
+Incr Delay (d2), s/veh		210.9	0.0	3.1	236.8	0.9	1.4	131.4	0.0	0.0	132.3	0.0	0.0
+Initial Q Delay(d3),s/veh		0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+%ile Back of Q (50%), veh/ln		27.4	0.0	6.8	18.3	8.3	8.4	27.0	0.0	0.0	27.5	0.0	0.0
+Lane Grp Delay (d), s/veh		341.1	0.0	25.3	268.9	25.9	27.7	158.6	0.0	0.0	165.4	0.0	0.0
+Lane Grp LOS          		F		C	F	C	C	F			F		
+Approach Vol, veh/h   			1014			1023			552			555	
+Approach Delay, s/veh 			235.5			107.3			158.6			165.4	
+Approach LOS          			F			F			F			F	
+
+Timer                 													
+Assigned Phs          			4		3	8			2			6	
+Phs Duration (G+Y+Rc), s			46.0		14.0	60.0			40.0			40.0	
+Change Period (Y+Rc), s			5.0		5.0	5.0			5.0			5.0	
+Max Green Setting (Gmax), s			41.0		9.0	55.0			35.0			35.0	
+Max Q Clear Time (g_c+I1), s			43.0		11.0	21.2			37.0			37.0	
+Green Ext Time (p_c), s			0.0		0.0	12.3			0.0			0.0	
+
+Intersection Summary
+HCM 2010 Ctrl Delay   				167.9
+HCM 2010 LOS          				F
+
+Notes
+
+
+Sample File for Dan Baseline	Synchro 8 Report
+	Sample.syn
+
+HCM 2010 Signalized Intersection Summary	Terry O. Brown, P.E.
+9: 4th St. & Mid St.	1/26/2013
+
+
+
+Movement              		EBL	EBT	EBR	WBL	WBT	WBR	NBL	NBT	NBR	SBL	SBT	SBR
+Lane Configurations   		0	<1>	0	0	<1>	0	1	1>	0	1	1>	0
+Volume (veh/h)        		420	421	422	423	424	425	426	427	428	429	430	431
+Number                		7	4	14	3	8	18	5	2	12	1	6	16
+Initial Q (Qb), veh   		0	0	0	0	0	0	0	0	0	0	0	0
+Ped-Bike Adj(A_pbT)   		1.00		1.00	1.00		1.00	1.00		1.00	1.00		1.00
+Parking Bus Adj       		1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00
+Adj Sat Flow veh/h/ln 		184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5
+Lanes                 		0	1	0	0	1	0	1	1	0	1	1	0
+Cap, veh/h            		225	177	177	225	177	177	242	237	238	242	237	238
+Arrive On Green       		0.16	0.16	0.16	0.48	0.48	0.48	0.09	0.28	0.28	0.09	0.28	0.28
+Sat Flow, veh/h       		368	369	370	368	369	370	1757	846	849	1757	847	848
+Grp Volume(v), veh/h  		1329	0	0	1338	0	0	448	0	900	452	0	907
+Grp Sat Flow(s),veh/h/ln		1106	0	0	1106	0	0	1757	0	1695	1757	0	1695
+Q Serve(g_s), s       		0.0	0.0	0.0	0.0	0.0	0.0	9.0	0.0	28.0	9.0	0.0	28.0
+Cycle Q Clear(g_c), s 		48.0	0.0	0.0	48.0	0.0	0.0	9.0	0.0	28.0	9.0	0.0	28.0
+Prop In Lane          		0.33		0.33	0.33		0.33	1.00		0.50	1.00		0.50
+Lane Grp Cap(c), veh/h		579	0	0	579	0	0	242	0	475	242	0	475
+V/C Ratio(X)          		2.30	0.00	0.00	2.31	0.00	0.00	1.85	0.00	1.90	1.87	0.00	1.91
+Avail Cap(c_a), veh/h 		579	0	0	579	0	0	242	0	475	242	0	475
+HCM Platoon Ratio     		0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00
+Upstream Filter(I)    		1.00	0.00	0.00	1.00	0.00	0.00	1.00	0.00	1.00	1.00	0.00	1.00
+Uniform Delay (d), s/veh		44.1	0.0	0.0	28.0	0.0	0.0	28.7	0.0	36.0	28.7	0.0	36.0
+Incr Delay (d2), s/veh		588.3	0.0	0.0	595.3	0.0	0.0	397.8	0.0	411.3	404.8	0.0	417.8
+Initial Q Delay(d3),s/veh		0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+%ile Back of Q (50%), veh/ln		110.3	0.0	0.0	110.5	0.0	0.0	31.0	0.0	66.1	31.5	0.0	66.9
+Lane Grp Delay (d), s/veh		632.4	0.0	0.0	623.3	0.0	0.0	426.5	0.0	447.3	433.5	0.0	453.8
+Lane Grp LOS          		F			F			F		F	F		F
+Approach Vol, veh/h   			1329			1338			1348			1359	
+Approach Delay, s/veh 			632.4			623.3			440.4			447.1	
+Approach LOS          			F			F			F			F	
+
+Timer                 													
+Assigned Phs          			4			8		5	2		1	6	
+Phs Duration (G+Y+Rc), s			53.0			53.0		14.0	33.0		14.0	33.0	
+Change Period (Y+Rc), s			5.0			5.0		5.0	5.0		5.0	5.0	
+Max Green Setting (Gmax), s			48.0			48.0		9.0	28.0		9.0	28.0	
+Max Q Clear Time (g_c+I1), s			50.0			50.0		11.0	30.0		11.0	30.0	
+Green Ext Time (p_c), s			0.0			0.0		0.0	0.0		0.0	0.0	
+
+Intersection Summary
+HCM 2010 Ctrl Delay   				535.1
+HCM 2010 LOS          				F
+
+Notes
+
+
+Sample File for Dan Baseline	Synchro 8 Report
+	Sample.syn
+
+HCM 2010 Signalized Intersection Summary	Terry O. Brown, P.E.
+10: 5th St. & Mid St.	1/26/2013
+
+
+
+Movement              		EBL		EBR				NBL	NBT			SBT	SBR
+Lane Configurations   		1		1				1	3			3	1
+Volume (veh/h)        		520		521				522	523			524	525
+Number                		7		14				5	2			6	16
+Initial Q (Qb), veh   		0		0				0	0			0	0
+Ped-Bike Adj(A_pbT)   		1.00		1.00				1.00					1.00
+Parking Bus Adj       		1.00		1.00				1.00	1.00			1.00	1.00
+Adj Sat Flow veh/h/ln 		184.5		184.5				184.5	184.5			184.5	184.5
+Lanes                 		1		1				1	3			3	1
+Cap, veh/h            		650		1066				648	2669			856	847
+Arrive On Green       		0.37		0.37				0.10	0.17			0.06	0.06
+Sat Flow, veh/h       		1757		1568				1757	5202			5202	1568
+Grp Volume(v), veh/h  		547		548				549	551			552	553
+Grp Sat Flow(s),veh/h/ln		1757		1568				1757	1679			1679	1568
+Q Serve(g_s), s       		28.5		17.2				24.7	9.4			10.7	17.0
+Cycle Q Clear(g_c), s 		28.5		17.2				24.7	9.4			10.7	17.0
+Prop In Lane          		1.00		1.00				1.00					1.00
+Lane Grp Cap(c), veh/h		650		1066				648	2669			856	847
+V/C Ratio(X)          		0.84		0.51				0.85	0.21			0.64	0.65
+Avail Cap(c_a), veh/h 		650		1066				648	2669			856	847
+HCM Platoon Ratio     		0.00		0.00				0.00	0.00			0.00	0.00
+Upstream Filter(I)    		1.00		1.00				1.00	1.00			1.00	1.00
+Uniform Delay (d), s/veh		28.8		7.9				30.1	23.3			44.2	16.5
+Incr Delay (d2), s/veh		12.5		1.8				12.9	0.2			3.7	3.9
+Initial Q Delay(d3),s/veh		0.0		0.0				0.0	0.0			0.0	0.0
+%ile Back of Q (50%), veh/ln		14.6		20.5				12.8	4.3			5.2	15.9
+Lane Grp Delay (d), s/veh		41.3		9.6				43.1	23.4			48.0	20.4
+Lane Grp LOS          		D		A				D	C			D	C
+Approach Vol, veh/h   		1095							1100			1105	
+Approach Delay, s/veh 		25.5							33.2			34.2	
+Approach LOS          		C							C			C	
+
+Timer                 													
+Assigned Phs          								5	2			6	
+Phs Duration (G+Y+Rc), s								36.0	58.0			22.0	
+Change Period (Y+Rc), s								5.0	5.0			5.0	
+Max Green Setting (Gmax), s								31.0	53.0			17.0	
+Max Q Clear Time (g_c+I1), s								26.7	11.4			19.0	
+Green Ext Time (p_c), s								0.8	13.7			0.0	
+
+Intersection Summary
+HCM 2010 Ctrl Delay   				31.0
+HCM 2010 LOS          				C
+
+Notes
+
+
+Sample File for Dan Baseline	Synchro 8 Report
+	Sample.syn
+
+HCM 2010 Signalized Intersection Summary	Terry O. Brown, P.E.
+11: 1st St. & South St.	1/26/2013
+
+
+
+Movement              		EBL	EBT	EBR	WBL	WBT	WBR	NBL	NBT	NBR	SBL	SBT	SBR
+Lane Configurations   		1	2	1	1	2	1	1	2	1	1	2	1
+Volume (veh/h)        		130	131	132	133	134	135	136	137	138	139	141	142
+Number                		7	4	14	3	8	18	5	2	12	1	6	16
+Initial Q (Qb), veh   		0	0	0	0	0	0	0	0	0	0	0	0
+Ped-Bike Adj(A_pbT)   		1.00		1.00	1.00		1.00	1.00		1.00	1.00		1.00
+Parking Bus Adj       		1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00
+Adj Sat Flow veh/h/ln 		184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5
+Lanes                 		1	2	1	1	2	1	1	2	1	1	2	1
+Cap, veh/h            		574	736	612	581	736	612	591	806	643	600	806	643
+Arrive On Green       		0.18	0.21	0.21	0.06	0.07	0.07	0.18	0.23	0.23	0.06	0.08	0.08
+Sat Flow, veh/h       		1757	3505	1568	1757	3505	1568	1757	3505	1568	1757	3505	1568
+Grp Volume(v), veh/h  		137	138	139	140	141	142	143	144	145	146	148	149
+Grp Sat Flow(s),veh/h/ln		1757	1752	1568	1757	1752	1568	1757	1752	1568	1757	1752	1568
+Q Serve(g_s), s       		5.2	3.2	5.9	5.7	3.8	6.7	5.2	3.3	6.0	5.8	4.0	6.9
+Cycle Q Clear(g_c), s 		5.2	3.2	5.9	5.7	3.8	6.7	5.2	3.3	6.0	5.8	4.0	6.9
+Prop In Lane          		1.00		1.00	1.00		1.00	1.00		1.00	1.00		1.00
+Lane Grp Cap(c), veh/h		574	736	612	581	736	612	591	806	643	600	806	643
+V/C Ratio(X)          		0.24	0.19	0.23	0.24	0.19	0.23	0.24	0.18	0.23	0.24	0.18	0.23
+Avail Cap(c_a), veh/h 		574	736	612	581	736	612	591	806	643	600	806	643
+HCM Platoon Ratio     		0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00
+Upstream Filter(I)    		1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00
+Uniform Delay (d), s/veh		20.3	32.5	20.4	23.4	38.5	24.3	19.0	30.9	19.2	22.0	37.4	23.3
+Incr Delay (d2), s/veh		1.0	0.6	0.9	1.0	0.6	0.9	1.0	0.5	0.8	1.0	0.5	0.8
+Initial Q Delay(d3),s/veh		0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+%ile Back of Q (50%), veh/ln		2.3	1.5	2.4	2.7	1.8	2.9	2.3	1.5	2.4	2.8	1.9	3.0
+Lane Grp Delay (d), s/veh		21.2	33.0	21.3	24.4	39.1	25.2	20.0	31.4	20.0	23.0	37.9	24.2
+Lane Grp LOS          		C	C	C	C	D	C	C	C	B	C	D	C
+Approach Vol, veh/h   			414			423			432			443	
+Approach Delay, s/veh 			25.2			29.6			23.8			28.4	
+Approach LOS          			C			C			C			C	
+
+Timer                 													
+Assigned Phs          		7	4		3	8		5	2		1	6	
+Phs Duration (G+Y+Rc), s		23.0	26.0		23.0	26.0		23.0	28.0		23.0	28.0	
+Change Period (Y+Rc), s		5.0	5.0		5.0	5.0		5.0	5.0		5.0	5.0	
+Max Green Setting (Gmax), s		18.0	21.0		18.0	21.0		18.0	23.0		18.0	23.0	
+Max Q Clear Time (g_c+I1), s		7.2	7.9		7.7	8.7		7.2	8.0		7.8	8.9	
+Green Ext Time (p_c), s		0.2	2.3		0.2	2.2		0.3	2.5		0.3	2.5	
+
+Intersection Summary
+HCM 2010 Ctrl Delay   				26.7
+HCM 2010 LOS          				C
+
+Notes
+
+
+Sample File for Dan Baseline	Synchro 8 Report
+	Sample.syn
+
+HCM 2010 TWSC	Terry O. Brown, P.E.
+12: South St. & 2nd St.	1/26/2013
+
+
+
+Intersection          										
+Intersection Delay, s/veh		4.8								
+                      										
+
+Movement              		EBL	EBT			WBT	WBR	SBL		SBR
+Vol, veh/h            		230	231			232	233	23		235
+Conflicting Peds, #/hr		0	0			0	0	0		0
+Sign Control          		Free	Free			Free	Free	Stop		Stop
+RT Channelized        		None	None			None	None	None		None
+Storage Length        		0					0	200		0
+Median Width          			12			12		12		
+Grade, %              			0%			0%		0%		
+Peak Hour Factor      		0.95	0.95			0.95	0.95	0.95		0.95
+Heavy Vehicles, %     		3	3			3	3	3		3
+Mvmt Flow             		242	243			244	245	24		247
+Number of Lanes       		0	2			2	0	1		1
+                      										
+
+Major/Minor           			Major 1			Major 2				
+Conflicting Flow All  		489	0			-	0	973		245
+             Stage 1  		-	-			-	-	367		-
+             Stage 2  		-	-			-	-	606		-
+Follow-up Headway     		2.23	-			-	-	3.53		3.33
+Pot Capacity-1 Maneuver		1063	-			-	-	248		752
+             Stage 1  		-	-			-	-	668		-
+             Stage 2  		-	-			-	-	504		-
+Time blocked-Platoon, %		0	-			-	-	0		0
+Mov Capacity-1 Maneuver		1063	-			-	-	183		752
+Mov Capacity-2 Maneuver		-	-			-	-	183		-
+             Stage 1  		-	-			-	-	668		-
+             Stage 2  		-	-			-	-	371		-
+                      										
+
+Approach              		EB				WB		SB		
+HCM Control Delay, s  		4.9				0		13.5		
+HCM LOS               		-				-		B		
+                      										
+
+Minor Lane / Major Mvmt			EBL	EBT	WBT	WBR	SBLn1	SBLn2
+Cap, veh/h            			1063	-	-	-	183	752
+HCM Control Delay, s  			9.383	0.4	-	-	27.6	12.1
+HCM Lane V/C Ratio    			0.23	-	-	-	0.13	0.33
+HCM Lane LOS          			A	A	-	-	D	B
+HCM 95th-tile Q, veh  			0.9	-	-	-	0.4	1.4
+
+Notes
+~ : Volume Exceeds Capacity; $ : Delay Exceeds 300 Seconds; Error : Computation Not Defined
+
+
+Sample File for Dan Baseline	Synchro 8 Report
+	Sample.syn
+
+HCM 2010 Signalized Intersection Summary	Terry O. Brown, P.E.
+13: 3rd St. & South St.	1/26/2013
+
+
+
+Movement              		EBL	EBT	EBR	WBL	WBT	WBR	NBL	NBT	NBR	SBL	SBT	SBR
+Lane Configurations   		1	2	1	1	2	1	1	1>	0	0	<1>	0
+Volume (veh/h)        		330	331	332	333	334	335	336	337	338	339	340	341
+Number                		7	4	14	3	8	18	5	2	12	1	6	16
+Initial Q (Qb), veh   		0	0	0	0	0	0	0	0	0	0	0	0
+Ped-Bike Adj(A_pbT)   		1.00		1.00	1.00		1.00	1.00		1.00	1.00		1.00
+Parking Bus Adj       		1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00
+Adj Sat Flow veh/h/ln 		184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5
+Lanes                 		1	2	1	1	2	1	1	1	0	0	1	0
+Cap, veh/h            		218	526	314	216	526	235	160	542	543	196	149	149
+Arrive On Green       		0.02	0.05	0.05	0.06	0.15	0.15	0.05	0.64	0.64	0.90	0.90	0.90
+Sat Flow, veh/h       		1757	3505	1568	1757	3505	1568	1757	846	849	275	276	277
+Grp Volume(v), veh/h  		347	348	349	351	352	353	354	0	711	1074	0	0
+Grp Sat Flow(s),veh/h/ln		1757	1752	1568	1757	1752	1568	1757	0	1695	827	0	0
+Q Serve(g_s), s       		6.0	9.8	15.0	6.0	9.5	15.0	5.0	0.0	26.0	38.0	0.0	0.0
+Cycle Q Clear(g_c), s 		6.0	9.8	15.0	6.0	9.5	15.0	5.0	0.0	26.0	54.0	0.0	0.0
+Prop In Lane          		1.00		1.00	1.00		1.00	1.00		0.50	0.33		0.33
+Lane Grp Cap(c), veh/h		218	526	314	216	526	235	160	0	1085	495	0	0
+V/C Ratio(X)          		1.59	0.66	1.11	1.62	0.67	1.50	2.21	0.00	0.66	2.17	0.00	0.00
+Avail Cap(c_a), veh/h 		218	526	314	216	526	235	160	0	1085	495	0	0
+HCM Platoon Ratio     		0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00
+Upstream Filter(I)    		1.00	1.00	1.00	1.00	1.00	1.00	1.00	0.00	1.00	1.00	0.00	0.00
+Uniform Delay (d), s/veh		42.1	45.0	44.4	40.8	40.2	42.5	28.8	0.0	11.2	14.8	0.0	0.0
+Incr Delay (d2), s/veh		287.6	6.4	84.7	301.1	6.6	246.4	566.4	0.0	3.1	533.6	0.0	0.0
+Initial Q Delay(d3),s/veh		0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+%ile Back of Q (50%), veh/ln		20.1	5.1	15.5	20.7	4.7	22.0	27.3	0.0	10.6	85.2	0.0	0.0
+Lane Grp Delay (d), s/veh		329.8	51.5	129.2	341.9	46.8	288.9	595.2	0.0	14.3	548.3	0.0	0.0
+Lane Grp LOS          		F	D	F	F	D	F	F		B	F		
+Approach Vol, veh/h   			1044			1056			1065			1074	
+Approach Delay, s/veh 			169.9			225.8			207.4			548.3	
+Approach LOS          			F			F			F			F	
+
+Timer                 													
+Assigned Phs          		7	4		3	8		5	2			6	
+Phs Duration (G+Y+Rc), s		11.0	20.0		11.0	20.0		10.0	69.0			59.0	
+Change Period (Y+Rc), s		5.0	5.0		5.0	5.0		5.0	5.0			5.0	
+Max Green Setting (Gmax), s		6.0	15.0		6.0	15.0		5.0	64.0			54.0	
+Max Q Clear Time (g_c+I1), s		8.0	17.0		8.0	17.0		7.0	28.0			56.0	
+Green Ext Time (p_c), s		0.0	0.0		0.0	0.0		0.0	21.6			0.0	
+
+Intersection Summary
+HCM 2010 Ctrl Delay   				289.1
+HCM 2010 LOS          				F
+
+Notes
+
+
+Sample File for Dan Baseline	Synchro 8 Report
+	Sample.syn
+
+HCM 2010 Signalized Intersection Summary	Terry O. Brown, P.E.
+14: South St. & 4th St.	1/26/2013
+
+
+
+Movement              		EBL	EBT			WBT	WBR				SBL		SBR
+Lane Configurations   		1	2			2>	0				1>		0
+Volume (veh/h)        		430	431			432	433				434		435
+Number                		7	4			8	18				1		16
+Initial Q (Qb), veh   		0	0			0	0				0		0
+Ped-Bike Adj(A_pbT)   		1.00					1.00				1.00		1.00
+Parking Bus Adj       		1.00	1.00			1.00	1.00				1.00		1.00
+Adj Sat Flow veh/h/ln 		184.5	184.5			184.5	184.5				184.5		184.5
+Lanes                 		1	2			2	0				0		0
+Cap, veh/h            		388	1472			333	298				274		275
+Arrive On Green       		0.06	0.14			0.06	0.06				0.48		0.48
+Sat Flow, veh/h       		1757	3597			1845	1568				571		573
+Grp Volume(v), veh/h  		453	454			455	456				1372		0
+Grp Sat Flow(s),veh/h/ln		1757	1752			1752	1568				1715		0
+Q Serve(g_s), s       		18.0	11.7			19.0	19.0				48.0		0.0
+Cycle Q Clear(g_c), s 		18.0	11.7			19.0	19.0				48.0		0.0
+Prop In Lane          		1.00					1.00				0.33		0.33
+Lane Grp Cap(c), veh/h		388	1472			333	298				823		0
+V/C Ratio(X)          		1.17	0.31			1.37	1.53				1.67		0.00
+Avail Cap(c_a), veh/h 		388	1472			333	298				823		0
+HCM Platoon Ratio     		0.00	0.00			0.00	0.00				0.00		0.00
+Upstream Filter(I)    		1.00	1.00			1.00	1.00				1.00		0.00
+Uniform Delay (d), s/veh		34.0	30.0			46.9	46.9				26.0		0.0
+Incr Delay (d2), s/veh		99.5	0.5			183.1	255.1				305.3		0.0
+Initial Q Delay(d3),s/veh		0.0	0.0			0.0	0.0				0.0		0.0
+%ile Back of Q (50%), veh/ln		18.4	5.6			25.9	29.2				89.5		0.0
+Lane Grp Delay (d), s/veh		133.6	30.5			230.0	302.0				331.3		0.0
+Lane Grp LOS          		F	C			F	F				F		
+Approach Vol, veh/h   			907			911					1372		
+Approach Delay, s/veh 			82.0			266.0					331.3		
+Approach LOS          			F			F					F		
+
+Timer                 													
+Assigned Phs          		7	4			8							
+Phs Duration (G+Y+Rc), s		23.0	47.0			24.0							
+Change Period (Y+Rc), s		5.0	5.0			5.0							
+Max Green Setting (Gmax), s		18.0	42.0			19.0							
+Max Q Clear Time (g_c+I1), s		20.0	13.7			21.0							
+Green Ext Time (p_c), s		0.0	11.2			0.0							
+
+Intersection Summary
+HCM 2010 Ctrl Delay   				241.8
+HCM 2010 LOS          				F
+
+Notes
+Shared L-R not supported by HCM Engine. Results calculated based on TW’s interpretation of HCM 2010 to continue analysis.
+
+
+Sample File for Dan Baseline	Synchro 8 Report
+	Sample.syn
+
+HCM 2010 Signalized Intersection Summary	Terry O. Brown, P.E.
+15: 5th St. & South St.	1/26/2013
+
+
+
+Movement              		EBL	EBT	EBR	WBL	WBT	WBR	NBL	NBT	NBR	SBL	SBT	SBR
+Lane Configurations   		1	2	1	1	2	1	1	3>	0	1	3>	0
+Volume (veh/h)        		530	531	532	533	534	535	536	537	538	539	540	541
+Number                		7	4	14	3	8	18	5	2	12	1	6	16
+Initial Q (Qb), veh   		0	0	0	0	0	0	0	0	0	0	0	0
+Ped-Bike Adj(A_pbT)   		1.00		1.00	1.00		1.00	1.00		1.00	1.00		1.00
+Parking Bus Adj       		1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00
+Adj Sat Flow veh/h/ln 		184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5	184.5
+Lanes                 		1	2	1	1	2	1	1	3	0	1	3	0
+Cap, veh/h            		468	526	596	468	526	596	486	671	314	486	671	314
+Arrive On Green       		0.07	0.05	0.05	0.22	0.15	0.15	0.23	0.20	0.20	0.08	0.07	0.07
+Sat Flow, veh/h       		1757	3505	1568	1757	3505	1568	1757	3357	1568	1757	3357	1568
+Grp Volume(v), veh/h  		558	559	560	561	562	563	564	565	566	567	568	569
+Grp Sat Flow(s),veh/h/ln		1757	1752	1568	1757	1752	1568	1757	1679	1568	1757	1679	1568
+Q Serve(g_s), s       		22.0	15.0	15.0	22.0	15.0	15.0	23.0	16.2	20.0	23.0	16.7	20.0
+Cycle Q Clear(g_c), s 		22.0	15.0	15.0	22.0	15.0	15.0	23.0	16.2	20.0	23.0	16.7	20.0
+Prop In Lane          		1.00		1.00	1.00		1.00	1.00		1.00	1.00		1.00
+Lane Grp Cap(c), veh/h		468	526	596	468	526	596	486	671	314	486	671	314
+V/C Ratio(X)          		1.19	1.06	0.94	1.20	1.07	0.94	1.16	0.84	1.80	1.17	0.85	1.81
+Avail Cap(c_a), veh/h 		468	526	596	468	526	596	486	671	314	486	671	314
+HCM Platoon Ratio     		0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00
+Upstream Filter(I)    		1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00
+Uniform Delay (d), s/veh		33.4	47.5	32.2	28.5	42.5	30.0	27.0	38.5	40.0	34.7	45.2	46.7
+Incr Delay (d2), s/veh		105.6	57.1	24.7	108.1	59.0	25.5	93.2	12.2	374.6	95.5	12.5	378.9
+Initial Q Delay(d3),s/veh		0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+%ile Back of Q (50%), veh/ln		23.9	11.3	16.9	23.7	11.0	17.5	21.6	8.0	40.6	22.5	8.8	41.5
+Lane Grp Delay (d), s/veh		139.0	104.7	56.9	136.6	101.5	55.5	120.1	50.6	414.6	130.1	57.6	425.6
+Lane Grp LOS          		F	F	E	F	F	E	F	D	F	F	E	F
+Approach Vol, veh/h   			1677			1686			1695			1704	
+Approach Delay, s/veh 			100.2			97.8			195.3			204.6	
+Approach LOS          			F			F			F			F	
+
+Timer                 													
+Assigned Phs          		7	4		3	8		5	2		1	6	
+Phs Duration (G+Y+Rc), s		27.0	20.0		27.0	20.0		28.0	25.0		28.0	25.0	
+Change Period (Y+Rc), s		5.0	5.0		5.0	5.0		5.0	5.0		5.0	5.0	
+Max Green Setting (Gmax), s		22.0	15.0		22.0	15.0		23.0	20.0		23.0	20.0	
+Max Q Clear Time (g_c+I1), s		24.0	17.0		24.0	17.0		25.0	22.0		25.0	22.0	
+Green Ext Time (p_c), s		0.0	0.0		0.0	0.0		0.0	0.0		0.0	0.0	
+
+Intersection Summary
+HCM 2010 Ctrl Delay   				149.8
+HCM 2010 LOS          				F
+
+Notes
+
+
+Sample File for Dan Baseline	Synchro 8 Report
+	Sample.syn

@@ -1,0 +1,260 @@
+HCM 2010 Signalized Intersection Summary
+1: Ave. "A" & Paseo del Nowhere	8/3/2012
+
+
+
+Movement              		EBL	EBT	EBR	WBL	WBT	WBR	NBL	NBT	NBR	SBL	SBT	SBR
+Lane Configurations   		1	1	1	1	1>	0	1	2	1	1	2>	0
+Volume (vph)          		100	200	99	200	300	199	99	100	90	300	400	50
+Number                		7	4	14	3	8	18	5	2	12	1	6	16
+Initial Queue, veh    		0	0	0	0	0	0	0	0	0	0	0	0
+Ped-Bike Adj(A_pbT)   		1.00		1.00	1.00		1.00	1.00		1.00	1.00		1.00
+Parking, Bus Adj      		1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00
+Adj Sat Flow Rate     		1863	1863	1863	1863	1863	1863	1863	1863	1863	1863	1863	1863
+Lanes                 		1	1	1	1	1	0	1	2	1	1	2	0
+Capacity, veh/h       		226	637	542	484	358	237	404	1211	542	599	1454	181
+Arriving On Green     		0.05	0.34	0.34	0.05	0.34	0.34	0.34	0.34	0.34	0.05	0.45	0.45
+Sat Flow, veh/h       		1774.0	1583.3	1583.3	1774.0	1046.3	694.0	903.4	3539.2	1583.3	1774.0	3250.1	404.1
+Grp Volume(v), veh/h  		108.7	217.4	107.6	217.4	0.0	542.4	107.6	108.7	97.8	326.1	248.2	241.0
+Grp Sat Flow(s),veh/h/ln		1774.0	1862.7	1583.3	1774.0	0.0	1740.3	903.4	1769.6	1583.3	1774.0	1862.7	1791.4
+Q Serve(g_s), s       		3.0	6.6	3.6	4.0	0.0	22.6	6.8	1.6	3.3	4.0	6.5	6.5
+Cycle Q Clear(g_c), s 		3.0	6.6	3.6	4.0	0.0	22.6	6.8	1.6	3.3	4.0	6.5	6.5
+Proportion In Lane    		1.000		1.000	1.000		0.399	1.000		1.000	1.000		0.226
+Lane Grp Cap(c), veh/h		226.1	637.3	541.7	483.9	0.0	595.4	403.8	1210.8	541.7	599.2	833.3	801.4
+V/C Ratio(X)          		0.481	0.341	0.199	0.449	0.000	0.911	0.266	0.090	0.181	0.544	0.298	0.301
+Avail Cap(c_a), veh/h 		226.1	637.3	541.7	483.9	0.0	595.4	403.8	1210.8	541.7	599.2	833.3	801.4
+HCM Platoon Ratio     		1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00	1.00
+Upstream Filter(I)    		1.000	1.000	1.000	1.000	0.000	1.000	1.000	1.000	1.000	1.000	1.000	1.000
+Uniform Delay (d), s/veh		18.7	18.6	17.6	18.3	0.0	23.9	18.7	17.0	17.5	17.9	13.4	13.4
+Incr Delay (d2), s/veh		7.1	1.5	0.8	3.0	0.0	20.5	1.6	0.1	0.7	3.5	0.9	1.0
+Initial Q Delay(d3),s/veh		0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+Lane Group Delay (d), s/veh		25.8	20.1	18.5	21.3	0.0	44.4	20.3	17.1	18.3	21.4	14.3	14.4
+Lane Group LOS        		C	C	B	C		D	C	B	B	C	B	B
+Approach Volume, veh/h			434			760			314			815	
+Approach Delay, s/veh 			21.1			37.8			18.6			17.2	
+Approach LOS          			C			D			B			B	
+
+Timer                 													
+Assigned Phase        		7	4		3	8			2		1	6	
+Phase Duration (G+Y+Rc), s		8.00	30.00		8.00	30.00			30.00		8.00	38.00	
+Change Period (Y+Rc), s		4.00	4.00		4.00	4.00			4.00		4.00	4.00	
+Max Green Setting (Gmax), s		4.00	26.00		4.00	26.00			26.00		4.00	26.00	
+Max Q Clear Time (g_c+I1), s		5.00	8.61		6.00	24.64			8.76		6.00	8.53	
+Green Extension Time (p_c)		0.00	5.15		0.00	0.74			4.35		0.00	4.38	
+
+Intersection Summary
+HCM 2010 Control Delay				24.8
+HCM 2010 Level of Service				C
+
+
+Test Problem  11/25/2011 Base Case	Synchro 8 Report
+	Page 0
+
+HCM 2010 Signalized Intersection Summary
+2: Ave. "A" & Paseo del Somewhere	8/3/2012
+
+
+
+Movement              					WBL		WBR		NBT	NBR	SBL	SBT	
+Lane Configurations   					1		1		2>	0	0	<2	
+Volume (vph)          					30		60		300	112	50	650	
+Number                					3		18		2	12	1	6	
+Initial Queue, veh    					0		0		0	0	0	0	
+Ped-Bike Adj(A_pbT)   					1.00		1.00			1.00	1.00		
+Parking, Bus Adj      					1.00		1.00		1.00	1.00	1.00	1.00	
+Adj Sat Flow Rate     					1863		1863		1863	1863	1863	1863	
+Lanes                 					1		1		2	0	0	2	
+Capacity, veh/h       					503		449		1519	556	154	1805	
+Arriving On Green     					0.28		0.28		0.58	0.58	0.58	0.58	
+Sat Flow, veh/h       					1774.0		1583.3		2638.3	953.7	230.6	3079.8	
+Grp Volume(v), veh/h  					32.6		65.2		231.5	216.3	364.3	396.6	
+Grp Sat Flow(s),veh/h/ln					1774.0		1583.3		1862.7	1694.4	1545.4	1695.1	
+Q Serve(g_s), s       					0.8		1.8		3.5	3.7	0.0	7.4	
+Cycle Q Clear(g_c), s 					0.8		1.8		3.5	3.7	6.1	7.4	
+Proportion In Lane    					1.000		1.000			0.563	0.149		
+Lane Grp Cap(c), veh/h					502.6		448.6		1086.6	988.4	970.4	0.0	
+V/C Ratio(X)          					0.065		0.145		0.213	0.219	0.375	0.000	
+Avail Cap(c_a), veh/h 					502.6		448.6		1086.6	988.4	970.4	0.0	
+HCM Platoon Ratio     					1.00		1.00		1.00	1.00	1.00	1.00	
+Upstream Filter(I)    					1.000		1.000		1.000	1.000	1.000	1.000	
+Uniform Delay (d), s/veh					15.7		16.1		5.9	6.0	6.5	0.0	
+Incr Delay (d2), s/veh					0.2		0.7		0.4	0.5	1.1	0.0	
+Initial Q Delay(d3),s/veh					0.0		0.0		0.0	0.0	0.0	0.0	
+Lane Group Delay (d), s/veh					15.9		16.8		6.4	6.5	7.6	0.0	
+Lane Group LOS        					B		B		A	A	A		
+Approach Volume, veh/h					98				448			761	
+Approach Delay, s/veh 					16.5				6.4			3.6	
+Approach LOS          					B				A			A	
+
+Timer                 													
+Assigned Phase        									2			6	
+Phase Duration (G+Y+Rc), s									39.00			39.00	
+Change Period (Y+Rc), s									4.00			4.00	
+Max Green Setting (Gmax), s									35.00			35.00	
+Max Q Clear Time (g_c+I1), s									5.66			9.44	
+Green Extension Time (p_c)									9.18			8.76	
+
+Intersection Summary
+HCM 2010 Control Delay				5.6
+HCM 2010 Level of Service				A
+
+
+Test Problem  11/25/2011 Base Case	Synchro 8 Report
+	Page 0
+
+HCM 2010 Signalized Intersection Summary
+3: Ave. "A" & Paseo "Z"	8/3/2012
+
+
+
+Movement              		EBL		EBR				NBL	NBT			SBT	SBR
+Lane Configurations   		1>		0				1	2			2	1
+Volume (vph)          		20		250				10	340			390	14
+Number                		7		14				5	2			6	16
+Initial Queue, veh    		0		0				0	0			0	0
+Ped-Bike Adj(A_pbT)   		1.00		1.00				1.00					1.00
+Parking, Bus Adj      		1.00		0.00				1.00	1.00			1.00	1.00
+Adj Sat Flow Rate     		1863		1863				1863	1863			1863	1863
+Lanes                 		1		0				1	2			2	1
+Capacity, veh/h       		0		0				1101	2831			2831	1267
+Arriving On Green     		0.00		0.00				0.80	0.80			0.80	0.80
+Sat Flow, veh/h       		0.0						959.4	3632.4			3632.3	1583.3
+Grp Volume(v), veh/h  		0.0						10.9	369.6			423.9	15.2
+Grp Sat Flow(s),veh/h/ln		0.0						959.4	1769.6			1769.6	1583.3
+Q Serve(g_s), s       		0.0						0.1	0.5			0.5	0.0
+Cycle Q Clear(g_c), s 		0.0						0.6	0.5			0.5	0.0
+Proportion In Lane    		0.000						1.000					1.000
+Lane Grp Cap(c), veh/h		0.0						1101.4	2831.4			2831.4	1266.7
+V/C Ratio(X)          		0.000						0.010	0.131			0.150	0.012
+Avail Cap(c_a), veh/h 		0.0						1101.4	2831.4			2831.4	1266.7
+HCM Platoon Ratio     		1.00						1.00	1.00			1.00	1.00
+Upstream Filter(I)    		0.000						1.000	1.000			1.000	1.000
+Uniform Delay (d), s/veh		0.0						0.5	0.4			0.5	0.4
+Incr Delay (d2), s/veh		0.0						0.0	0.1			0.1	0.0
+Initial Q Delay(d3),s/veh		0.0						0.0	0.0			0.0	0.0
+Lane Group Delay (d), s/veh		0.0						0.5	0.5			0.6	0.4
+Lane Group LOS        								A	A			A	A
+Approach Volume, veh/h		0							380			439	
+Approach Delay, s/veh 		0.0							0.5			0.6	
+Approach LOS          									A			A	
+
+Timer                 													
+Assigned Phase        									2			6	
+Phase Duration (G+Y+Rc), s									20.00			20.00	
+Change Period (Y+Rc), s									4.00			4.00	
+Max Green Setting (Gmax), s									16.00			16.00	
+Max Q Clear Time (g_c+I1), s									2.60			2.54	
+Green Extension Time (p_c)									4.50			4.51	
+
+Intersection Summary
+HCM 2010 Control Delay				0.6
+HCM 2010 Level of Service				A
+
+
+Test Problem  11/25/2011 Base Case	Synchro 8 Report
+	Page 0
+
+HCM 2010 Signalized Intersection Summary
+4: Paseo del Nowhere & Ave. "B"	8/3/2012
+
+
+
+Movement              		EBL	EBT			WBT	WBR				SBL		SBR
+Lane Configurations   		1	1			1	1				1		1
+Volume (vph)          		55	555			700	60				18		26
+Number                		5	2			6	16				7		14
+Initial Queue, veh    		0	0			0	0				0		0
+Ped-Bike Adj(A_pbT)   		1.00					1.00				1.00		1.00
+Parking, Bus Adj      		1.00	1.00			1.00	1.00				1.00		1.00
+Adj Sat Flow Rate     		1863	1863			1863	1863				1863		1863
+Lanes                 		1	1			1	1				1		1
+Capacity, veh/h       		328	1087			1087	924				503		449
+Arriving On Green     		0.58	0.58			0.58	0.58				0.28		0.28
+Sat Flow, veh/h       		702.1	1862.7			1862.7	1583.3				1774.0		1583.3
+Grp Volume(v), veh/h  		59.8	603.3			760.9	65.2				19.6		28.3
+Grp Sat Flow(s),veh/h/ln		702.1	1862.7			1862.7	1583.3				1774.0		1583.3
+Q Serve(g_s), s       		3.9	12.0			17.3	1.1				0.5		0.8
+Cycle Q Clear(g_c), s 		21.2	12.0			17.3	1.1				0.5		0.8
+Proportion In Lane    		1.000					1.000				1.000		1.000
+Lane Grp Cap(c), veh/h		327.6	1086.6			1086.6	923.6				502.6		448.6
+V/C Ratio(X)          		0.183	0.555			0.700	0.071				0.039		0.063
+Avail Cap(c_a), veh/h 		327.6	1086.6			1086.6	923.6				502.6		448.6
+HCM Platoon Ratio     		1.00	1.00			1.00	1.00				1.00		1.00
+Upstream Filter(I)    		1.000	1.000			1.000	1.000				1.000		1.000
+Uniform Delay (d), s/veh		16.3	7.7			8.8	5.4				15.6		15.7
+Incr Delay (d2), s/veh		1.2	2.0			3.8	0.1				0.1		0.3
+Initial Q Delay(d3),s/veh		0.0	0.0			0.0	0.0				0.0		0.0
+Lane Group Delay (d), s/veh		17.5	9.7			12.6	5.6				15.7		16.0
+Lane Group LOS        		B	A			B	A				B		B
+Approach Volume, veh/h			663			826					48		
+Approach Delay, s/veh 			10.4			12.0					15.9		
+Approach LOS          			B			B					B		
+
+Timer                 													
+Assigned Phase        			2			6							
+Phase Duration (G+Y+Rc), s			39.00			39.00							
+Change Period (Y+Rc), s			4.00			4.00							
+Max Green Setting (Gmax), s			35.00			35.00							
+Max Q Clear Time (g_c+I1), s			23.20			19.26							
+Green Extension Time (p_c)			7.45			9.10							
+
+Intersection Summary
+HCM 2010 Control Delay				11.5
+HCM 2010 Level of Service				B
+
+
+Test Problem  11/25/2011 Base Case	Synchro 8 Report
+	Page 0
+
+HCM 2010 Signalized Intersection Summary
+8: Ave. "C1" & Paseo del Nowhere	8/3/2012
+
+
+
+Movement              			EBT	EBR	WBL	WBT		NBL		NBR			
+Lane Configurations   			1	1	1	1		1>		0			
+Volume (vph)          			500	199	333	600		88		99			
+Number                			2	12	1	6		3		18			
+Initial Queue, veh    			0	0	0	0		0		0			
+Ped-Bike Adj(A_pbT)   				1.00	1.00			1.00		1.00			
+Parking, Bus Adj      			1.00	1.00	1.00	1.00		1.00		0.00			
+Adj Sat Flow Rate     			1863	1863	1863	1863		1863		1863			
+Lanes                 			1	1	1	1		1		0			
+Capacity, veh/h       			1622	1379	981	1622		0		0			
+Arriving On Green     			1.00	1.00	0.87	0.87		0.00		0.00			
+Sat Flow, veh/h       			1862.7	1583.3	859.2	1862.7		0.0					
+Grp Volume(v), veh/h  			543.5	216.3	362.0	652.2		0.0					
+Grp Sat Flow(s),veh/h/ln			1862.7	1583.3	859.2	1862.7		0.0					
+Q Serve(g_s), s       			0.0	0.0	2.9	2.2		0.0					
+Cycle Q Clear(g_c), s 			0.0	0.0	2.9	2.2		0.0					
+Proportion In Lane    				1.000	1.000			0.000					
+Lane Grp Cap(c), veh/h			1622.4	1379.0	980.6	1622.4		0.0					
+V/C Ratio(X)          			0.335	0.157	0.369	0.402		0.000					
+Avail Cap(c_a), veh/h 			1622.4	1379.0	980.6	1622.4		0.0					
+HCM Platoon Ratio     			2.00	2.00	1.00	1.00		1.00					
+Upstream Filter(I)    			1.000	1.000	1.000	1.000		0.000					
+Uniform Delay (d), s/veh			0.0	0.0	0.4	0.4		0.0					
+Incr Delay (d2), s/veh			0.6	0.2	1.1	0.7		0.0					
+Initial Q Delay(d3),s/veh			0.0	0.0	0.0	0.0		0.0					
+Lane Group Delay (d), s/veh			0.6	0.2	1.5	1.1		0.0					
+Lane Group LOS        			A	A	A	A							
+Approach Volume, veh/h			760			1014		0					
+Approach Delay, s/veh 			0.5			1.3		0.0					
+Approach LOS          			A			A							
+
+Timer                 													
+Assigned Phase        			2			6							
+Phase Duration (G+Y+Rc), s			31.00			31.00							
+Change Period (Y+Rc), s			4.00			4.00							
+Max Green Setting (Gmax), s			27.00			27.00							
+Max Q Clear Time (g_c+I1), s			2.00			4.91							
+Green Extension Time (p_c)			13.20			12.30							
+
+Intersection Summary
+HCM 2010 Control Delay				0.9
+HCM 2010 Level of Service				A
+
+
+Test Problem  11/25/2011 Base Case	Synchro 8 Report
+	Page 0
+
